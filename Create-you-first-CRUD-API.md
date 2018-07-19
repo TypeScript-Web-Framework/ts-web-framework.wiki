@@ -1,23 +1,30 @@
+# Using TWF-CLI
+You can use the command line interface to create a new API Controller
+```bash
+twf add controller index index.html
+```
+
+## And yep, this is you API controller!
 ```typescript
 @Api
 export class IndexController extends Controller {
 
-    @HttpPost("/user/:id")
+    @HttpPost("/index.html")
     public create () {
-        this.httpOk();
+        this.httpCreated();
     }
 
-    @HttpGet("/user/:id")
+    @HttpGet("/index.html")
     public read () {
         this.httpOk();
     }
 
-    @HttpPut("/user/:id")
+    @HttpPut("/index.html")
     public update () {
         this.httpOk();
     }
 
-    @HttpDelete("/user/:id")
+    @HttpDelete("/index.html")
     public delete () {
         this.httpOk();
     }
